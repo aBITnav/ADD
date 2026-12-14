@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ADD — 100+ Unique Animated Dropdown Menus UI Inventory</title>
-  <meta name="description" content="Interactive portfolio showcase of 100 unique animated dropdown menu designs across 10 curated categories — 3D, Glass, Material, Spring, Clip-Path, Cyber, Retro, Rich Interactive &amp; Creative — with 1-click code copy.">
+  <title>ADD — 1,000+ Animated Dropdown Menus &amp; Agentic Selectors Studio</title>
+  <meta name="description" content="1,000+ Animated Dropdown Menus &amp; Agentic Selectors Studio — 100 handcrafted motion archetypes × 10 design system skins across 10 real-world use cases (including AI &amp; Agentic) with Drag-and-Drop Canvas, Multi-Format Export (HTML/React/Web Component/Agentic JSON), and llms.txt.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,22 +20,40 @@
   </script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="dropdowns.css">
+  <link rel="stylesheet" href="skins.css">
 </head>
-<body data-open-mode="click">
+<body data-open-mode="click" data-view="gallery">
 
   <!-- Sticky Glassmorphic Studio Top Bar -->
   <header class="topbar" role="banner">
     <div class="topbar-inner">
-      <a href="#top" class="brand" aria-label="ADD Animated Drop Downs Home">
+      <a href="#top" class="brand" id="brandHomeLink" aria-label="ADD Animated Drop Downs Home">
         <span class="brand-mark" aria-hidden="true">ADD</span>
         <span class="brand-title">
           <span class="brand-name">
             Animated Drop Downs
-            <span class="brand-pill" id="totalCountBadge">100 Styles</span>
+            <span class="brand-pill" id="totalCountBadge">1,000 Styles</span>
           </span>
-          <span class="brand-sub">Pure HTML5 · CSS3 · Zero-Dependency UI Inventory</span>
+          <span class="brand-sub">100 Archetypes × 10 Skins × 10 Domains · Agentic UI Studio</span>
         </span>
       </a>
+
+      <!-- Primary Studio View Switcher -->
+      <nav class="view-nav" role="tablist" aria-label="Studio views">
+        <button type="button" class="view-tab is-active" data-view-target="gallery" role="tab" aria-selected="true">
+          <span aria-hidden="true">⊞</span>
+          <span>Browse 1,000 Gallery</span>
+        </button>
+        <button type="button" class="view-tab" data-view-target="studio" role="tab" aria-selected="false">
+          <span aria-hidden="true">❖</span>
+          <span>Drag &amp; Drop Canvas</span>
+          <span class="view-badge" id="navCanvasCount">4</span>
+        </button>
+        <button type="button" class="view-tab" data-view-target="agentic" role="tab" aria-selected="false">
+          <span aria-hidden="true">✦</span>
+          <span>Agentic API / llms.txt</span>
+        </button>
+      </nav>
 
       <div class="topbar-controls">
         <div class="search-wrap">
@@ -44,7 +62,7 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="Search 100 styles (e.g. Origami, Glass, Raycast)..."
+            placeholder="Search 1,000 styles (e.g. Model Router, Glass, Cyber)..."
             aria-label="Search animated dropdown styles"
             autocomplete="off"
           >
@@ -57,9 +75,9 @@
           <button type="button" class="mode-btn" data-mode="hover" aria-pressed="false">Hover</button>
         </div>
 
-        <button type="button" id="toggleAllBtn" class="studio-btn" aria-pressed="false">
+        <button type="button" id="toggleAllBtn" class="studio-btn" aria-pressed="false" title="Expand or close all dropdowns on current page">
           <span id="toggleAllIcon" aria-hidden="true">⊞</span>
-          <span id="toggleAllLabel">Expand All</span>
+          <span id="toggleAllLabel">Expand Page</span>
         </button>
 
         <button type="button" id="themeToggleBtn" class="studio-btn theme-btn" aria-label="Toggle dark and light mode" title="Toggle Dark / Light Mode">
@@ -70,134 +88,404 @@
   </header>
 
   <main id="top" class="container">
-    <!-- Hero Overview -->
-    <section class="hero" aria-label="Overview">
-      <div class="hero-card">
-        <div class="hero-copy">
-          <div class="hero-eyebrow">✦ UI MOTION STUDIO · 10 CATEGORIES × 10 STYLES</div>
-          <h1>100 Unique Animated Dropdown Menus</h1>
+
+    <!-- ====================================================================
+         VIEW 1: BROWSE 1,000 GALLERY
+         ==================================================================== -->
+    <div id="viewGallery" class="studio-view is-active">
+      <!-- Hero Overview -->
+      <section class="hero" aria-label="Overview">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <div class="hero-eyebrow">✦ 100 ARCHETYPES × 10 DESIGN SKINS × 10 REAL-WORLD DOMAINS</div>
+            <h1>1,000 Animated Dropdowns &amp; Agentic Selectors</h1>
+            <p>
+              Explore 1,000 uniquely named, domain-ready animated dropdown menus spanning
+              <strong>AI &amp; Agentic</strong>, SaaS, Fintech, IDE, E-Commerce, Media, Analytics, Gaming, Mobile, and Editorial—built with
+              pure HTML5, CSS3 &amp; ES6 JS. Drag any card into the live <strong>Drag &amp; Drop Canvas</strong> or export as
+              HTML, React JSX, Web Components, or Agentic JSON.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="hero-cta-primary" id="heroOpenStudioBtn">
+                <span aria-hidden="true">❖</span>
+                <span>Open Drag &amp; Drop Canvas</span>
+              </button>
+              <button type="button" class="hero-cta-secondary" id="heroFilterAiBtn">
+                <span aria-hidden="true">✦</span>
+                <span>Explore AI &amp; Agentic (100)</span>
+              </button>
+              <button type="button" class="hero-cta-ghost" id="heroOpenAgenticBtn">
+                <span aria-hidden="true">↗</span>
+                <span>llms.txt &amp; catalog.json</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-stats" aria-label="Inventory statistics">
+            <div class="stat-chip">
+              <span class="stat-value">1,000</span>
+              <span class="stat-label">Unique Dropdowns</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value">10 × 10</span>
+              <span class="stat-label">Skins × Use Cases</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value">60 fps</span>
+              <span class="stat-label">Paged + IO Paused</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value">4-Format</span>
+              <span class="stat-label">HTML · React · WC · AI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Facet Filter Studio Bar -->
+      <section class="filter-bar" aria-label="Multi-facet filters">
+        <div class="facet-stack">
+          <div class="facet-row">
+            <span class="facet-label">Use Case</span>
+            <div class="filter-pills" id="useCasePills" role="tablist" aria-label="Filter dropdowns by use case"></div>
+          </div>
+
+          <div class="facet-row">
+            <span class="facet-label">Design Skin</span>
+            <div class="filter-pills" id="skinPills" role="tablist" aria-label="Filter dropdowns by design skin"></div>
+          </div>
+
+          <div class="facet-row">
+            <span class="facet-label">Motion</span>
+            <div class="filter-pills" id="categoryPills" role="tablist" aria-label="Filter dropdowns by animation category"></div>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <div class="results-left">
+            <span id="resultsCountText" class="results-count">Showing 1–36 of 1,000 styles</span>
+            <button type="button" id="clearAllFiltersBtn" class="clear-filters-btn" style="display:none;">✕ Reset Filters</button>
+          </div>
+          <div class="results-right">
+            <span>Drag any card to dock · Press <kbd>/</kbd> to search · <kbd>Esc</kbd> to close</span>
+            <a href="#origin-classics">2018 Origin Classics ↓</a>
+          </div>
+        </div>
+
+        <!-- Top Pagination Bar -->
+        <div class="pagination-bar" id="paginationTop" aria-label="Gallery pagination top"></div>
+      </section>
+
+      <!-- Interactive 36-per-page Gallery Grid -->
+      <section class="gallery-grid" id="galleryGrid" aria-label="Animated dropdown showcase gallery"></section>
+
+      <!-- Bottom Pagination + Load More Bar -->
+      <div class="pagination-bar pagination-bottom" id="paginationBottom" aria-label="Gallery pagination bottom"></div>
+
+      <!-- 2018 Origin Classics Archive (Preserves dd1..dd5/ and assets/bg.jpg) -->
+      <section class="classics-section" id="origin-classics" aria-label="2018 Origin Classics">
+        <div class="classics-shell">
+          <div class="classics-head">
+            <div>
+              <div class="hero-eyebrow classics-eyebrow">
+                ★ 2018 ORIGIN ARCHIVE · PURE CSS STAGGERED DEMOS
+              </div>
+              <h2>The Original 5 ADD Classics</h2>
+              <p>
+                Where this repository began in 2018: five pure HTML5 &amp; CSS3 hover-triggered staggered keyframe
+                dropdowns sharing <code>assets/bg.jpg</code>—preserved intact as live standalone demos.
+              </p>
+            </div>
+          </div>
+
+          <div class="classics-grid">
+            <a class="classic-link" href="dd1/animated%20dropdown.htm">
+              <span class="classic-num">CLASSIC 01 · dd1/</span>
+              <span class="classic-title">Slide Up Stagger</span>
+              <span class="classic-desc">Items fade in while translating vertically from 60px over 0.5s.</span>
+            </a>
+            <a class="classic-link" href="dd2/dd2.htm">
+              <span class="classic-num">CLASSIC 02 · dd2/</span>
+              <span class="classic-title">Scale Pop</span>
+              <span class="classic-desc">Items scale smoothly from 0 to 1 with staggered delays over 0.5s.</span>
+            </a>
+            <a class="classic-link" href="dd3/dd3.htm">
+              <span class="classic-num">CLASSIC 03 · dd3/</span>
+              <span class="classic-title">Slide Left</span>
+              <span class="classic-desc">Items slide in horizontally from 70px to 0 over 0.4s.</span>
+            </a>
+            <a class="classic-link" href="dd4/dd4.htm">
+              <span class="classic-num">CLASSIC 04 · dd4/</span>
+              <span class="classic-title">Rotate &amp; Slide</span>
+              <span class="classic-desc">Angled 45deg rotation combined with horizontal entry over 0.6s.</span>
+            </a>
+            <a class="classic-link" href="dd5/dd5.htm">
+              <span class="classic-num">CLASSIC 05 · dd5/</span>
+              <span class="classic-title">Zoom &amp; Slide</span>
+              <span class="classic-desc">Dramatic zoom down from scale(3) to scale(0.6) over 0.5s.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ====================================================================
+         VIEW 2: DRAG & DROP STUDIO CANVAS
+         ==================================================================== -->
+    <div id="viewStudio" class="studio-view" hidden>
+      <section class="studio-header">
+        <div>
+          <div class="hero-eyebrow">❖ INTERACTIVE DRAG &amp; DROP STUDIO</div>
+          <h2>Compose Live App Toolbars &amp; Export Multi-Format Code</h2>
           <p>
-            Explore a curated inventory of hardware-accelerated 3D unfolds, frosted glass panels,
-            production SaaS menus, spring physics, clip-path reveals, neon cyber UIs, tactile retro controls,
-            and live interactive patterns—complete with instant standalone HTML &amp; CSS copy.
+            Drag any dropdown from the 1,000-component palette onto the target frame, test opening them live,
+            drag-to-reorder, customize skin/accent/scale/speed/labels, and export the entire composition.
           </p>
         </div>
-
-        <div class="hero-stats" aria-label="Inventory statistics">
-          <div class="stat-chip">
-            <span class="stat-value">100</span>
-            <span class="stat-label">Unique Styles</span>
+        <div class="studio-header-actions">
+          <div class="preset-group" role="group" aria-label="Load starter preset">
+            <button type="button" class="studio-btn" data-preset="ai-agent">✦ AI Agent Kit</button>
+            <button type="button" class="studio-btn" data-preset="ide-bar">{} IDE Bar</button>
+            <button type="button" class="studio-btn" data-preset="saas-nav">☁ SaaS Header</button>
           </div>
-          <div class="stat-chip">
-            <span class="stat-value">10</span>
-            <span class="stat-label">Design Categories</span>
-          </div>
-          <div class="stat-chip">
-            <span class="stat-value">0 KB</span>
-            <span class="stat-label">External JS Libs</span>
-          </div>
-          <div class="stat-chip">
-            <span class="stat-value">1-Click</span>
-            <span class="stat-label">Code Export</span>
-          </div>
+          <button type="button" class="studio-btn" id="studioClearBtn">Clear</button>
+          <button type="button" class="hero-cta-primary" id="studioExportBtn">
+            <span aria-hidden="true">&lt;/&gt;</span>
+            <span>Export Canvas</span>
+          </button>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Category Filter Pills -->
-    <section class="filter-bar" aria-label="Category filters">
-      <div class="filter-pills" id="categoryPills" role="tablist" aria-label="Filter dropdowns by category"></div>
-      <div class="results-meta">
-        <span id="resultsCountText">Showing 100 of 100 animated dropdown styles</span>
-        <span>
-          Click or switch to Hover mode · Press <kbd>Esc</kbd> to close ·
-          <a href="#origin-classics">View 2018 Origin Classics ↓</a>
-        </span>
-      </div>
-    </section>
-
-    <!-- Interactive 100-Dropdown Gallery Grid -->
-    <section class="gallery-grid" id="galleryGrid" aria-label="Animated dropdown showcase gallery"></section>
-
-    <!-- 2018 Origin Classics Archive (Preserves dd1..dd5/ and assets/bg.jpg) -->
-    <section class="classics-section" id="origin-classics" aria-label="2018 Origin Classics">
-      <div class="classics-shell">
-        <div class="classics-head">
-          <div>
-            <div class="hero-eyebrow" style="background: rgba(250, 204, 21, 0.16); color: #fde047; border-color: rgba(250, 204, 21, 0.35);">
-              ★ 2018 ORIGIN ARCHIVE · PURE CSS STAGGERED DEMOS
+      <div class="studio-workbench">
+        <!-- Left Sidebar: Searchable 1,000 Component Palette -->
+        <aside class="studio-palette" aria-label="Component palette">
+          <div class="panel-head">
+            <h3>Component Palette</h3>
+            <span class="panel-pill" id="paletteCountBadge">1,000</span>
+          </div>
+          <div class="palette-filters">
+            <input
+              type="search"
+              id="paletteSearchInput"
+              class="palette-input"
+              placeholder="Search 1,000 dropdowns..."
+              aria-label="Search palette components"
+              autocomplete="off"
+            >
+            <div class="palette-select-row">
+              <select id="paletteUseCaseSelect" class="palette-select" aria-label="Filter palette by use case"></select>
+              <select id="paletteSkinSelect" class="palette-select" aria-label="Filter palette by skin"></select>
             </div>
-            <h2>The Original 5 ADD Classics</h2>
-            <p>
-              Where this repository began in 2018: five pure HTML5 &amp; CSS3 hover-triggered staggered keyframe
-              dropdowns sharing <code>assets/bg.jpg</code>—preserved intact as live standalone demos.
-            </p>
+          </div>
+          <div class="palette-list" id="paletteList"></div>
+          <div class="palette-footer">
+            <button type="button" class="studio-btn" id="paletteMoreBtn">Load More (+24)</button>
+          </div>
+        </aside>
+
+        <!-- Center Stage: Live Target App Frame -->
+        <section class="studio-stage-col" aria-label="Live drop canvas">
+          <div class="frame-switcher" id="frameSwitcher" role="tablist" aria-label="Preview app frame">
+            <button type="button" class="frame-tab is-active" data-frame="ai-toolbar" role="tab" aria-selected="true">✦ AI Agent Toolbar</button>
+            <button type="button" class="frame-tab" data-frame="saas-topbar" role="tab" aria-selected="false">☁ SaaS Topbar</button>
+            <button type="button" class="frame-tab" data-frame="ide-bar" role="tab" aria-selected="false">{} IDE Command Bar</button>
+            <button type="button" class="frame-tab" data-frame="ecom-filter" role="tab" aria-selected="false">▣ E-Commerce Bar</button>
+            <button type="button" class="frame-tab" data-frame="mobile-screen" role="tab" aria-selected="false">◎ Mobile Screen</button>
+            <button type="button" class="frame-tab" data-frame="blank-glass" role="tab" aria-selected="false">◇ Blank Glass Stage</button>
+          </div>
+
+          <div class="app-frame frame-ai-toolbar" id="studioAppFrame">
+            <div class="frame-chrome">
+              <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="chrome-url" id="frameUrlLabel">antigravity.studio / agent-session · live</div>
+              <div class="chrome-meta" id="frameMetaLabel">Drop components below ↓</div>
+            </div>
+
+            <!-- Live Droppable Toolbar Zone -->
+            <div class="canvas-dropzone" id="canvasDropZone" aria-label="Dropped dropdown components"></div>
+
+            <!-- Contextual Mock App Body (changes per selected frame) -->
+            <div class="frame-mock-body" id="frameMockBody"></div>
+          </div>
+
+          <div class="studio-hint-bar">
+            <span>Tip: Click any dropped dropdown's <strong>Select</strong> pill to edit its properties on the right, or drag items horizontally to reorder.</span>
+          </div>
+        </section>
+
+        <!-- Right Sidebar: Live Property Inspector -->
+        <aside class="studio-inspector" aria-label="Property inspector">
+          <div class="panel-head">
+            <h3>Live Inspector</h3>
+            <span class="panel-pill" id="inspectorSelectedBadge">None</span>
+          </div>
+          <div id="inspectorBody" class="inspector-body">
+            <div class="inspector-empty">
+              Select a dropdown on the canvas to customize its label, skin, accent color, scale, animation speed, and menu items.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         VIEW 3: AGENTIC API / llms.txt PLAYGROUND
+         ==================================================================== -->
+    <div id="viewAgentic" class="studio-view" hidden>
+      <section class="agentic-hero">
+        <div class="hero-eyebrow">✦ AGENTIC PLUG-AND-PLAY · MACHINE-READABLE COMPONENT REGISTRY</div>
+        <h2>Fetch &amp; Integrate Any of 1,000 Dropdowns via AI Agents</h2>
+        <p>
+          Point <strong>Antigravity</strong>, <strong>Claude Code</strong>, <strong>Cursor</strong>, or any MCP-enabled coding agent
+          directly to <code>llms.txt</code> and <code>catalog.json</code> hosted on GitHub Pages.
+        </p>
+
+        <div class="agentic-endpoints">
+          <div class="endpoint-card">
+            <div class="endpoint-top">
+              <span class="endpoint-badge">DISCOVERY</span>
+              <code>llms.txt</code>
+            </div>
+            <div class="endpoint-url">https://abitnav.github.io/ADD/llms.txt</div>
+            <div class="endpoint-actions">
+              <a href="llms.txt" target="_blank" rel="noopener noreferrer" class="studio-btn">Open Raw ↗</a>
+              <button type="button" class="studio-btn is-active" data-copy-text="https://abitnav.github.io/ADD/llms.txt">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="endpoint-card">
+            <div class="endpoint-top">
+              <span class="endpoint-badge">CATALOG INDEX</span>
+              <code>catalog.json</code>
+            </div>
+            <div class="endpoint-url">https://abitnav.github.io/ADD/catalog.json</div>
+            <div class="endpoint-actions">
+              <a href="catalog.json" target="_blank" rel="noopener noreferrer" class="studio-btn">Open JSON ↗</a>
+              <button type="button" class="studio-btn is-active" data-copy-text="https://abitnav.github.io/ADD/catalog.json">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="endpoint-card">
+            <div class="endpoint-top">
+              <span class="endpoint-badge">STYLESHEETS</span>
+              <code>dropdowns.css + skins.css</code>
+            </div>
+            <div class="endpoint-url">https://abitnav.github.io/ADD/dropdowns.css</div>
+            <div class="endpoint-actions">
+              <a href="skins.css" target="_blank" rel="noopener noreferrer" class="studio-btn">Open skins.css ↗</a>
+              <button type="button" class="studio-btn is-active" data-copy-text="<link rel=&quot;stylesheet&quot; href=&quot;https://abitnav.github.io/ADD/dropdowns.css&quot;>&#10;<link rel=&quot;stylesheet&quot; href=&quot;https://abitnav.github.io/ADD/skins.css&quot;>">Copy CDN Tags</button>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div class="classics-grid">
-          <a class="classic-link" href="dd1/animated%20dropdown.htm">
-            <span class="classic-num">CLASSIC 01 · dd1/</span>
-            <span class="classic-title">Slide Up Stagger</span>
-            <span class="classic-desc">Items fade in while translating vertically from 60px over 0.5s.</span>
-          </a>
-          <a class="classic-link" href="dd2/dd2.htm">
-            <span class="classic-num">CLASSIC 02 · dd2/</span>
-            <span class="classic-title">Scale Pop</span>
-            <span class="classic-desc">Items scale smoothly from 0 to 1 with staggered delays over 0.5s.</span>
-          </a>
-          <a class="classic-link" href="dd3/dd3.htm">
-            <span class="classic-num">CLASSIC 03 · dd3/</span>
-            <span class="classic-title">Slide Left</span>
-            <span class="classic-desc">Items slide in horizontally from 70px to 0 over 0.4s.</span>
-          </a>
-          <a class="classic-link" href="dd4/dd4.htm">
-            <span class="classic-num">CLASSIC 04 · dd4/</span>
-            <span class="classic-title">Rotate &amp; Slide</span>
-            <span class="classic-desc">Angled 45deg rotation combined with horizontal entry over 0.6s.</span>
-          </a>
-          <a class="classic-link" href="dd5/dd5.htm">
-            <span class="classic-num">CLASSIC 05 · dd5/</span>
-            <span class="classic-title">Zoom &amp; Slide</span>
-            <span class="classic-desc">Dramatic zoom down from scale(3) to scale(0.6) over 0.5s.</span>
-          </a>
+      <div class="agentic-grid">
+        <!-- Interactive Agent Prompt Builder -->
+        <section class="agentic-panel">
+          <div class="panel-head">
+            <h3>1-Click AI Agent Prompt Builder</h3>
+            <span class="panel-pill">Antigravity · Claude · Cursor</span>
+          </div>
+          <div class="agentic-form">
+            <label class="insp-field">
+              <span>Target Component</span>
+              <select id="agenticItemSelect" class="palette-select"></select>
+            </label>
+            <label class="insp-field">
+              <span>Output Framework</span>
+              <select id="agenticFrameworkSelect" class="palette-select">
+                <option value="React + TypeScript">React + TypeScript (Tailwind / CSS Module)</option>
+                <option value="Vanilla HTML5 + CSS3">Pure HTML5 + CSS3 + ES6 JS</option>
+                <option value="Web Component (Shadow DOM)">Web Component (&lt;eabhi-dropdown&gt;)</option>
+                <option value="Next.js App Router">Next.js App Router Client Component</option>
+                <option value="Vue 3 SFC">Vue 3 Single-File Component</option>
+              </select>
+            </label>
+            <div class="agentic-code-box">
+              <div class="agentic-code-head">
+                <span>Ready-to-Paste Agent Prompt</span>
+                <button type="button" class="modal-copy-btn" id="copyAgenticPromptBtn">Copy Prompt</button>
+              </div>
+              <pre class="modal-code"><code id="agenticPromptOutput"></code></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- Live llms.txt Preview -->
+        <section class="agentic-panel">
+          <div class="panel-head">
+            <h3>Live <code>llms.txt</code> Preview</h3>
+            <button type="button" class="studio-btn" id="copyLlmsTxtBtn">Copy llms.txt</button>
+          </div>
+          <div class="agentic-code-box agentic-scroll-box">
+            <pre class="modal-code"><code id="llmsPreviewCode">Loading llms.txt...</code></pre>
+          </div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Sticky Bottom Drop-Zone Dock (Visible in Gallery View for instant drag & drop) -->
+  <div class="drop-dock" id="dropDock" aria-label="Drag and drop studio dock">
+    <div class="drop-dock-inner">
+      <div class="drop-dock-zone" id="dockDropTarget">
+        <span class="dock-pulse" aria-hidden="true">❖</span>
+        <div class="dock-copy">
+          <strong>Drag &amp; Drop Studio Dock</strong>
+          <span id="dockStatusText">Drop any dropdown card here or click "+ Canvas"</span>
         </div>
       </div>
-    </section>
-  </main>
+      <div class="dock-chips" id="dockChips"></div>
+      <div class="dock-actions">
+        <button type="button" class="studio-btn" id="dockExportBtn">&lt;/&gt; Export</button>
+        <button type="button" class="hero-cta-primary dock-open-btn" id="dockOpenStudioBtn">
+          Open Canvas (<span id="dockCountNum">4</span>) →
+        </button>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>ADD</strong> — Animated Drop Downs UI Design Inventory · Built with pure HTML5, CSS3 &amp; ES6 JS.</span>
+      <span><strong>ADD</strong> — 1,000+ Animated Dropdown Menus &amp; Agentic Selectors Studio · Pure HTML5, CSS3 &amp; ES6 JS.</span>
       <span>
         Crafted by <a href="https://github.com/aBITnav" target="_blank" rel="noopener noreferrer">Abhinav Jha</a>
         · <a href="https://github.com/aBITnav/ADD" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        · <a href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
+        · <a href="catalog.json" target="_blank" rel="noopener noreferrer">catalog.json</a>
         · MIT License
       </span>
     </div>
   </footer>
 
-  <!-- Standalone Copy Code Modal -->
+  <!-- Multi-Format & Agentic Export Modal (Single Card OR Full Canvas) -->
   <div class="modal-backdrop" id="codeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-    <div class="modal-panel">
+    <div class="modal-panel modal-panel-wide">
       <div class="modal-header">
         <div class="modal-title-wrap">
-          <span class="card-id" id="modalIdBadge">#001</span>
-          <h2 class="modal-title" id="modalTitle">Origami Unfold</h2>
+          <span class="card-id" id="modalIdBadge">#0001</span>
+          <h2 class="modal-title" id="modalTitle">Component Export</h2>
           <span class="motion-badge" id="modalCategoryBadge">3D &amp; Perspective</span>
+          <span class="skin-badge" id="modalSkinBadge">Material 3 Tonal</span>
+          <span class="usecase-badge" id="modalUseCaseBadge">AI &amp; Agentic</span>
         </div>
-        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close code modal">✕</button>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close export modal">✕</button>
       </div>
 
       <div class="modal-toolbar">
-        <div class="modal-tabs" role="tablist" aria-label="Code snippet format">
-          <button type="button" class="modal-tab is-active" data-tab="full" role="tab" aria-selected="true">Full Snippet</button>
-          <button type="button" class="modal-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
-          <button type="button" class="modal-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+        <div class="modal-tabs" role="tablist" aria-label="Export code format">
+          <button type="button" class="modal-tab is-active" data-tab="html" role="tab" aria-selected="true">HTML + CSS</button>
+          <button type="button" class="modal-tab" data-tab="react" role="tab" aria-selected="false">React / JSX</button>
+          <button type="button" class="modal-tab" data-tab="webcomponent" role="tab" aria-selected="false">Web Component</button>
+          <button type="button" class="modal-tab" data-tab="agentic" role="tab" aria-selected="false">✦ Agentic JSON + Prompt</button>
         </div>
-        <button type="button" class="modal-copy-btn" id="modalCopyBtn">
-          <span id="modalCopyLabel">Copy Code</span>
-        </button>
+        <div class="modal-copy-group">
+          <button type="button" class="studio-btn" id="modalSecondaryCopyBtn" style="display:none;">Copy Prompt Only</button>
+          <button type="button" class="modal-copy-btn" id="modalCopyBtn">
+            <span id="modalCopyLabel">Copy Code</span>
+          </button>
+        </div>
       </div>
 
       <div class="modal-code-wrap">
@@ -210,6 +498,7 @@
   <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
 
   <script src="dropdowns-data.js"></script>
+  <script src="catalog-engine.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

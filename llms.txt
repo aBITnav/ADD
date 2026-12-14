@@ -1,0 +1,85 @@
+# ADD — 1,000+ Animated Dropdown Menus & Agentic Selectors Studio
+
+> Pure HTML5, CSS3, and zero-dependency ES6 JavaScript catalog of 1,000 animated dropdown menus and agentic selectors (100 handcrafted motion archetypes × 10 design system skins across 10 real-world use cases including AI & Agentic), with an interactive Drag & Drop Studio Canvas and multi-format export.
+
+- Live Studio: https://abitnav.github.io/ADD/
+- Repository: https://github.com/aBITnav/ADD
+- Machine-Readable Catalog (1,000 items): https://abitnav.github.io/ADD/catalog.json
+- Base Archetypes Stylesheet (`.dd-001`..`.dd-100`): https://abitnav.github.io/ADD/dropdowns.css
+- Design System Skins Stylesheet (10 `.skin-*` themes): https://abitnav.github.io/ADD/skins.css
+
+## Architecture (100 × 10 × 10 Orthogonal Matrix)
+
+Every component ID `dd-0001` through `dd-1000` combines:
+1. **100 Handcrafted Motion Archetypes** (`.dd-001` .. `.dd-100`) across 10 categories:
+   - `3d-perspective` (`dd-001`..`dd-010`)
+   - `glass-frosted` (`dd-011`..`dd-020`)
+   - `material-saas` (`dd-021`..`dd-030`)
+   - `spring-physics` (`dd-031`..`dd-040`)
+   - `morph-clip` (`dd-041`..`dd-050`)
+   - `minimal-editorial` (`dd-051`..`dd-060`)
+   - `neon-cyber` (`dd-061`..`dd-070`)
+   - `tactile-retro` (`dd-071`..`dd-080`)
+   - `rich-interactive` (`dd-081`..`dd-090` — search, multiselect, profile, notifications, swatch, workspace, status, shortcuts, split, nested)
+   - `directional-creative` (`dd-091`..`dd-100`)
+2. **10 Design System Aesthetic Skins** (`skins.css`):
+   - `.skin-material3` (Material 3 Tonal)
+   - `.skin-glass` (Frosted Glass)
+   - `.skin-neumorph` (Neumorphic Soft)
+   - `.skin-brutalist` (Neo-Brutalist)
+   - `.skin-cyber` (Cyber Neon)
+   - `.skin-minimal` (Swiss Minimal)
+   - `.skin-clay` (Claymorphic 3D)
+   - `.skin-terminal` (Terminal CLI)
+   - `.skin-aurora` (Aurora Prism)
+   - `.skin-editorial` (Editorial Serif)
+3. **10 Real-World Use-Case Domains** (100 components each):
+   - `ai-agentic` (Model Router, Reasoning Effort, MCP Tool Picker, Swarm Role Assigner, Prompt Template, Context Scope, Autonomy Policy, Memory Tier, Eval Harness, Live Multimodal)
+   - `saas-cloud`, `fintech-banking`, `developer-ide`, `ecommerce`, `media-audio`, `analytics-data`, `gaming-3d`, `mobile-os`, `editorial-brand`
+
+## Quick Plug-and-Play Integration for AI Coding Agents
+
+1. Fetch `https://abitnav.github.io/ADD/catalog.json` and filter `items` by `id`, `useCase`, `skin`, `category`, or `tags`.
+2. Include both stylesheets (or extract the `.dd-XXX` block from `dropdowns.css` and `.skin-YYY` block from `skins.css`):
+
+```html
+<link rel="stylesheet" href="https://abitnav.github.io/ADD/dropdowns.css">
+<link rel="stylesheet" href="https://abitnav.github.io/ADD/skins.css">
+```
+
+3. Render semantic accessible markup using `item.import.classes` (e.g., `dd dd-001 skin-material3`):
+
+```html
+<div class="dd dd-001 skin-material3">
+  <button type="button" class="dd-trigger" aria-haspopup="menu" aria-expanded="false">
+    <span>Gemini 2.5 Pro</span>
+    <span class="dd-caret" aria-hidden="true">▾</span>
+  </button>
+  <div class="dd-menu" role="menu">
+    <button type="button" class="dd-item" role="menuitem">
+      <span class="dd-item-main"><span class="dd-item-icon">✦</span><span>Gemini 2.5 Pro</span></span>
+      <span class="dd-item-meta">2M ctx</span>
+    </button>
+    <button type="button" class="dd-item" role="menuitem">
+      <span class="dd-item-main"><span class="dd-item-icon">◈</span><span>Claude 4 Sonnet</span></span>
+      <span class="dd-item-meta">200K</span>
+    </button>
+  </div>
+</div>
+```
+
+4. Toggle `.is-open` on `.dd` (updating `aria-expanded` on `.dd-trigger`) and dismiss on outside click or `Escape`.
+5. Optional live customization hooks supported by `skins.css`:
+   - Accent override: add `.has-custom-accent` and inline style `--dd-custom-accent: #6366f1;`
+   - Motion speed: `data-speed="fast"` or `data-speed="slow"` on `.dd`
+   - Theme polarity: `data-theme="dark"` (default) or `data-theme="light"` on `<html>`
+
+## Example Agent Queries
+
+- Find an AI model selector in frosted glass: filter `catalog.json` where `useCase === "ai-agentic"` and `skin === "glass"`.
+- Find an IDE git branch switcher in terminal style: filter `catalog.json` where `useCase === "developer-ide"` and `skin === "terminal"`.
+- Find a searchable dropdown: filter `catalog.json` where `interactive === "search"`.
+
+## License
+
+MIT License — crafted by Abhinav Jha (https://github.com/aBITnav/ADD).
