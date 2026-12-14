@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Animated Drop Downs (ADD)</title>
+	<style>
+		* {
+			box-sizing: border-box;
+		}
+		html, body {
+			margin: 0;
+			min-height: 100%;
+		}
+		body {
+			font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+			color: #f4f7fb;
+			background: #0b1628 url("assets/bg.jpg") no-repeat center center fixed;
+			background-size: cover;
+			padding: 48px 20px;
+		}
+		main {
+			max-width: 840px;
+			margin: 0 auto;
+			background: rgba(15, 23, 36, 0.85);
+			border: 1px solid rgba(255, 255, 255, 0.14);
+			border-radius: 12px;
+			padding: 32px;
+			box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+		}
+		h1 {
+			margin: 0 0 8px;
+			font-size: 2rem;
+		}
+		p.subtitle {
+			margin: 0 0 28px;
+			color: #cbd5e1;
+			line-height: 1.5;
+		}
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+			gap: 16px;
+		}
+		.card {
+			display: block;
+			padding: 20px;
+			border-radius: 8px;
+			background: rgba(34, 34, 34, 0.9);
+			border: 1px solid rgba(255, 255, 255, 0.12);
+			color: #fff;
+			text-decoration: none;
+			transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+		}
+		.card:hover {
+			transform: translateY(-3px);
+			border-color: #aa0;
+			background: rgba(45, 45, 45, 0.95);
+		}
+		.card h2 {
+			margin: 0 0 8px;
+			font-size: 1.15rem;
+			color: #e6e64c;
+		}
+		.card p {
+			margin: 0;
+			font-size: 0.9rem;
+			color: #d1d5db;
+			line-height: 1.4;
+		}
+		footer {
+			margin-top: 28px;
+			font-size: 0.85rem;
+			color: #94a3b8;
+		}
+	</style>
+</head>
+<body>
+	<main>
+		<h1>Animated Drop Downs</h1>
+		<p class="subtitle">
+			Pure HTML &amp; CSS staggered keyframe dropdown menu demos. Hover over the
+			<strong>Drop Down</strong> menu in any demo to trigger the staggered animation.
+		</p>
+		<section class="grid" aria-label="Dropdown variants">
+			<a class="card" href="dd1/animated%20dropdown.htm">
+				<h2>1. Slide Up</h2>
+				<p>Items fade in while translating vertically from <code>60px</code> over <code>0.5s</code>.</p>
+			</a>
+			<a class="card" href="dd2/dd2.htm">
+				<h2>2. Scale Pop</h2>
+				<p>Items scale smoothly from <code>0</code> to <code>1</code> over <code>0.5s</code>.</p>
+			</a>
+			<a class="card" href="dd3/dd3.htm">
+				<h2>3. Slide Left</h2>
+				<p>Items slide in horizontally from <code>70px</code> to <code>0</code> over <code>0.4s</code>.</p>
+			</a>
+			<a class="card" href="dd4/dd4.htm">
+				<h2>4. Rotate &amp; Slide</h2>
+				<p>Items enter with a <code>45deg</code> rotation and horizontal slide over <code>0.6s</code>.</p>
+			</a>
+			<a class="card" href="dd5/dd5.htm">
+				<h2>5. Zoom &amp; Slide</h2>
+				<p>Items zoom down from <code>scale(3)</code> to <code>scale(0.6)</code> over <code>0.5s</code>.</p>
+			</a>
+		</section>
+		<footer>
+			Shared background asset: <code>assets/bg.jpg</code> &middot; MIT License
+		</footer>
+	</main>
+</body>
+</html>
