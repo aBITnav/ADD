@@ -2,11 +2,11 @@
 
 > Pure HTML5, CSS3, and zero-dependency ES6 JavaScript catalog of 1,000 animated dropdown menus and agentic selectors (100 handcrafted motion archetypes × 10 design system skins across 10 real-world use cases including AI & Agentic), with an interactive Drag & Drop Studio Canvas and multi-format export.
 
-- Live Studio: https://abitnav.github.io/ADD/
-- Repository: https://github.com/aBITnav/ADD
-- Machine-Readable Catalog (1,000 items): https://abitnav.github.io/ADD/catalog.json
-- Base Archetypes Stylesheet (`.dd-001`..`.dd-100`): https://abitnav.github.io/ADD/dropdowns.css
-- Design System Skins Stylesheet (10 `.skin-*` themes): https://abitnav.github.io/ADD/skins.css
+- Live Studio: https://eabhisoft.github.io/ADD/
+- Repository: https://github.com/eAbhiSoft/ADD
+- Machine-Readable Catalog (1,000 items): https://eabhisoft.github.io/ADD/catalog.json
+- Base Archetypes Stylesheet (`.dd-001`..`.dd-100`): https://eabhisoft.github.io/ADD/dropdowns.css
+- Design System Skins Stylesheet (10 `.skin-*` themes): https://eabhisoft.github.io/ADD/skins.css
 
 ## Architecture (100 × 10 × 10 Orthogonal Matrix)
 
@@ -39,12 +39,12 @@ Every component ID `dd-0001` through `dd-1000` combines:
 
 ## Quick Plug-and-Play Integration for AI Coding Agents
 
-1. Fetch `https://abitnav.github.io/ADD/catalog.json` and filter `items` by `id`, `useCase`, `skin`, `category`, or `tags`.
+1. Fetch `https://eabhisoft.github.io/ADD/catalog.json` and filter `items` by `id`, `useCase`, `skin`, `category`, or `tags`.
 2. Include both stylesheets (or extract the `.dd-XXX` block from `dropdowns.css` and `.skin-YYY` block from `skins.css`):
 
 ```html
-<link rel="stylesheet" href="https://abitnav.github.io/ADD/dropdowns.css">
-<link rel="stylesheet" href="https://abitnav.github.io/ADD/skins.css">
+<link rel="stylesheet" href="https://eabhisoft.github.io/ADD/dropdowns.css">
+<link rel="stylesheet" href="https://eabhisoft.github.io/ADD/skins.css">
 ```
 
 3. Render semantic accessible markup using `item.import.classes` (e.g., `dd dd-001 skin-material3`):
@@ -82,4 +82,4 @@ Every component ID `dd-0001` through `dd-1000` combines:
 
 ## License
 
-MIT License — crafted by Abhinav Jha (https://github.com/aBITnav/ADD).
+MIT License — crafted by Abhinav Jha (https://github.com/eAbhiSoft/ADD).

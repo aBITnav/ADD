@@ -2,9 +2,9 @@
 
 An interactive, zero-dependency studio of **1,000 genuinely unique animated dropdown menus & agentic selectors** built with pure HTML5, CSS3, and ES6 JavaScript—combining **100 handcrafted motion archetypes × 10 design system aesthetic skins × 10 real-world use-case domains** (including **AI & Agentic**), complete with a live **Drag & Drop Studio Canvas**, **4-Format Export**, `catalog.json`, and `llms.txt`.
 
-**Live Studio:** [https://abitnav.github.io/ADD/](https://abitnav.github.io/ADD/)  
-**Agent Discovery (`llms.txt`):** [https://abitnav.github.io/ADD/llms.txt](https://abitnav.github.io/ADD/llms.txt)  
-**Machine-Readable Catalog (`catalog.json`):** [https://abitnav.github.io/ADD/catalog.json](https://abitnav.github.io/ADD/catalog.json)
+**Live Studio:** [https://eabhisoft.github.io/ADD/](https://eabhisoft.github.io/ADD/)  
+**Agent Discovery (`llms.txt`):** [https://eabhisoft.github.io/ADD/llms.txt](https://eabhisoft.github.io/ADD/llms.txt)  
+**Machine-Readable Catalog (`catalog.json`):** [https://eabhisoft.github.io/ADD/catalog.json](https://eabhisoft.github.io/ADD/catalog.json)
 
 ---
 
@@ -71,15 +71,15 @@ An interactive, zero-dependency studio of **1,000 genuinely unique animated drop
 AI coding agents (Antigravity, Claude Code, Cursor, Windsurf) can discover and drop any of the 1,000 components directly from GitHub Pages:
 
 ```text
-Drop component dd-0001 from https://abitnav.github.io/ADD/catalog.json into my React app
-following https://abitnav.github.io/ADD/llms.txt
+Drop component dd-0001 from https://eabhisoft.github.io/ADD/catalog.json into my React app
+following https://eabhisoft.github.io/ADD/llms.txt
 ```
 
 Direct CDN-style static stylesheet links:
 
 ```html
-<link rel="stylesheet" href="https://abitnav.github.io/ADD/dropdowns.css">
-<link rel="stylesheet" href="https://abitnav.github.io/ADD/skins.css">
+<link rel="stylesheet" href="https://eabhisoft.github.io/ADD/dropdowns.css">
+<link rel="stylesheet" href="https://eabhisoft.github.io/ADD/skins.css">
 ```
 
 ---
@@ -132,8 +132,8 @@ Then visit `http://localhost:8000`.
 
 ## License & Copyright
 
-[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://abitnav.github.io/eAbhiSoft/license.html)
+[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://eabhisoft.github.io/eAbhiSoft/license.html)
 
-**Copyright © 2018–2026 [eAbhiSoft](https://abitnav.github.io/eAbhiSoft/) — Founded by [Abhinav Jha (`aBITnav`)](https://github.com/aBITnav)**
+**Copyright © 2018–2026 [eAbhiSoft](https://eabhisoft.github.io/eAbhiSoft/) — Founded by [Abhinav Jha (`aBITnav`)](https://github.com/aBITnav)**
 
-This project is an official artifact under the **eAbhiSoft** umbrella, licensed under the **[eAbhiSoft Public License v1.0 (`EASL-1.0`)](LICENSE)** (`LicenseRef-EASL-1.0`) — see [COPYRIGHT.md](COPYRIGHT.md), [NOTICE](NOTICE), and the [Interactive License Portal](https://abitnav.github.io/eAbhiSoft/license.html).
+This project is an official artifact under the **eAbhiSoft** umbrella, licensed under the **[eAbhiSoft Public License v1.0 (`EASL-1.0`)](LICENSE)** (`LicenseRef-EASL-1.0`) — see [COPYRIGHT.md](COPYRIGHT.md), [NOTICE](NOTICE), and the [Interactive License Portal](https://eabhisoft.github.io/eAbhiSoft/license.html).
