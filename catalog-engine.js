@@ -2,7 +2,7 @@
  * Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
  * Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
  * SPDX-License-Identifier: LicenseRef-EASL-1.0
- * https://abitnav.github.io/eAbhiSoft/license.html
+ * https://eabhisoft.github.io/eAbhiSoft/license.html
  */
 
 /* ==========================================================================
@@ -1535,5 +1535,5 @@
   global.USE_CASES = USE_CASES;
   global.DROPDOWN_CATALOG = DROPDOWN_CATALOG;
   global.ADD_CATALOG_VERSION = '2.0.0';
-  global.ADD_PAGES_BASE = 'https://abitnav.github.io/ADD';
+  global.ADD_PAGES_BASE = 'https://eabhisoft.github.io/ADD';
 })(typeof window !== 'undefined' ? window : globalThis);
